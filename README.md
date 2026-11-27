@@ -6,9 +6,9 @@
 
 | Student ID | Full name | Questions owned |
 |---|---|---|
-| 24127430 | Nguyễn Anh Khôi | Q?, Q? |
-| 24127373 | Nguyễn Tấn Hiệu | Q?, Q? |
-| 24127061 | Ngô Trần Anh Khoa | Q?, Q? |
+| 24127430 | Nguyễn Anh Khôi | Q1, Q2 |
+| 24127373 | Nguyễn Tấn Hiệu | Q3, Q4 |
+| 24127061 | Ngô Trần Anh Khoa | Q5, Q6 |
 
 ## Task breakdown
 
@@ -38,14 +38,16 @@
 
 ## Questions
 
+Questions are numbered by owner (Q1–Q2, Q3–Q4, Q5–Q6), so the numbers stay the same if a question's content or type changes. Depth criteria (D1–D6) apply to non-ML questions only.
+
 | # | Question | Owner | Type | Depth criteria |
 |---|---|---|---|---|
-| Q1 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
-| Q2 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
-| Q3 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
-| Q4 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
-| Q5 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
-| Q6 | _TBD_ | _TBD_ | ML | – |
+| Q1 | _TBD_ | Nguyễn Anh Khôi | Non-ML | _TBD_ |
+| Q2 | _TBD_ | Nguyễn Anh Khôi | ML | – |
+| Q3 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ |
+| Q4 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ |
+| Q5 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ |
+| Q6 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ |
 
 ## Key findings
 
