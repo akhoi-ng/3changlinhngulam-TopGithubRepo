@@ -1,0 +1,95 @@
+# Top GitHub Repositories – CSC17104 Final Project
+
+> CSC17104 – Programming for Data Science, Faculty of Information Technology, University of Science (VNU-HCM).
+
+## Team members
+
+| Student ID | Full name | Questions owned |
+|---|---|---|
+| 24127430 | Nguyễn Anh Khôi | Q?, Q? |
+| 24127373 | Nguyễn Tấn Hiệu | Q?, Q? |
+| 24127061 | Ngô Trần Anh Khoa | Q?, Q? |
+
+## Task breakdown
+
+| Task | Owner(s) |
+|---|---|
+| Data collection | _TBD_ |
+| Data exploration | _TBD_ |
+| Analysis Q1–Q6 | see question list below |
+| README, slides | _TBD_ |
+
+## Dataset
+
+- **Name:** Most Popular Github Repositories (Projects)
+- **Source:** Kaggle – <https://www.kaggle.com/datasets/donbarbos/github-repos> (version 4)
+- **Author / organization:** Canard ([donbarbos](https://www.kaggle.com/donbarbos) on Kaggle)
+- **Publication date:** first published 2023-09-24, last updated 2023-10-01
+- **License:** [CC0: Public Domain](https://creativecommons.org/publicdomain/zero/1.0/). The author also notes that the GitHub API Terms of Service apply: the data may not be used for spamming, including selling GitHub users' personal information (e.g. to recruiters, headhunters or job boards).
+- **Collection method:** collected by the author with the GitHub Search API. Because the API returns at most 1,000 results per query, the author looped over star ranges (`stars:{low}..{high}`) small enough that each query returned fewer than 1,000 repositories. Only repositories with more than 167 stars are included, and the values are a snapshot taken around September 2023.
+- **Size:** about 215,000 rows (according to the author) × 24 columns, in a single file `repositories.csv` (zip archive: 23.29 MB)
+- **Columns:** `Name`, `Description`, `URL`, `Created At`, `Updated At`, `Homepage`, `Size`, `Stars`, `Forks`, `Issues`, `Watchers`, `Language`, `License`, `Topics`, `Has Issues`, `Has Projects`, `Has Downloads`, `Has Wiki`, `Has Pages`, `Has Discussions`, `Is Fork`, `Is Archived`, `Is Template`, `Default Branch`
+
+### Related public notebooks
+
+| Notebook | Author | How our questions differ |
+|---|---|---|
+| _TBD_ | _TBD_ | _TBD_ |
+
+## Questions
+
+| # | Question | Owner | Type | Depth criteria |
+|---|---|---|---|---|
+| Q1 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
+| Q2 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
+| Q3 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
+| Q4 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
+| Q5 | _TBD_ | _TBD_ | Non-ML | _TBD_ |
+| Q6 | _TBD_ | _TBD_ | ML | – |
+
+## Key findings
+
+_TBD_
+
+## Repository structure
+
+```
+.
+├── README.md
+├── environment.yml
+├── LLM_USAGE.md
+├── data/
+│   ├── raw/          # original data downloaded from Kaggle (not committed)
+│   └── processed/    # cleaned data produced by the notebooks (not committed)
+├── src/              # reusable Python modules
+├── notebooks/
+│   ├── 01_collection_exploration.ipynb
+│   ├── 02_analysis.ipynb
+│   └── 03_ml_question.ipynb
+└── slides.pdf
+```
+
+## How to run
+
+1. **Create the environment**
+
+   ```bash
+   conda env create -f environment.yml
+   conda activate topgithub
+   ```
+
+2. **Download the data** into `data/raw/`
+
+   With the Kaggle CLI (requires a Kaggle API token in `~/.kaggle/kaggle.json`):
+
+   ```bash
+   kaggle datasets download -d donbarbos/github-repos -p data/raw --unzip
+   ```
+
+   Or download it manually from the Kaggle page and extract it into `data/raw/`.
+
+3. **Run the notebooks in order**
+
+   1. `notebooks/01_collection_exploration.ipynb`
+   2. `notebooks/02_analysis.ipynb`
+   3. `notebooks/03_ml_question.ipynb`
