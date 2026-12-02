@@ -14,8 +14,9 @@
 
 | Task | Owner(s) |
 |---|---|
-| Data collection | _TBD_ |
-| Data exploration | _TBD_ |
+| Data collection | Nguyễn Anh Khôi |
+| Data exploration and preprocessing (`01_collection_exploration.ipynb`, sections 1–2) | Nguyễn Anh Khôi |
+| Question formulation (`01_collection_exploration.ipynb`, section 3) | each owner writes their own two questions |
 | Analysis Q1–Q6 | see question list below |
 | README, slides | _TBD_ |
 
@@ -27,7 +28,7 @@
 - **Publication date:** first published 2023-09-24, last updated 2023-10-01
 - **License:** [CC0: Public Domain](https://creativecommons.org/publicdomain/zero/1.0/). The author also notes that the GitHub API Terms of Service apply: the data may not be used for spamming, including selling GitHub users' personal information (e.g. to recruiters, headhunters or job boards).
 - **Collection method:** collected by the author with the GitHub Search API. Because the API returns at most 1,000 results per query, the author looped over star ranges (`stars:{low}..{high}`) small enough that each query returned fewer than 1,000 repositories. Only repositories with more than 167 stars are included, and the values are a snapshot taken around September 2023.
-- **Size:** about 215,000 rows (according to the author) × 24 columns, in a single file `repositories.csv` (zip archive: 23.29 MB)
+- **Size:** 215,029 rows × 24 columns, in a single file `repositories.csv` (zip archive: 23.29 MB)
 - **Columns:** `Name`, `Description`, `URL`, `Created At`, `Updated At`, `Homepage`, `Size`, `Stars`, `Forks`, `Issues`, `Watchers`, `Language`, `License`, `Topics`, `Has Issues`, `Has Projects`, `Has Downloads`, `Has Wiki`, `Has Pages`, `Has Discussions`, `Is Fork`, `Is Archived`, `Is Template`, `Default Branch`
 
 ### Related public notebooks
@@ -80,6 +81,12 @@ _TBD_
    conda activate topgithub
    ```
 
+   If the environment was created before `libblas=*=*openblas` was added to `environment.yml`, switch it to OpenBLAS once (the MKL build crashes the Jupyter kernel on Windows when plotting or fitting models):
+
+   ```bash
+   conda install -n topgithub -c conda-forge "libblas=*=*openblas"
+   ```
+
 2. **Download the data** into `data/raw/`
 
    With the Kaggle CLI (requires a Kaggle API token in `~/.kaggle/kaggle.json`):
@@ -92,6 +99,6 @@ _TBD_
 
 3. **Run the notebooks in order**
 
-   1. `notebooks/01_collection_exploration.ipynb`
+   1. `notebooks/01_collection_exploration.ipynb` – also saves the cleaned data to `data/processed/repositories_clean.pkl`, which the next two notebooks read
    2. `notebooks/02_analysis.ipynb`
    3. `notebooks/03_ml_question.ipynb`
