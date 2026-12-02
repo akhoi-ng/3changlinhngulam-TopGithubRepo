@@ -4,6 +4,7 @@ channels:
 dependencies:
   - python=3.11
   - numpy
+  - libblas=*=*openblas  # MKL BLAS crashes the kernel on Windows (OpenMP DLL mismatch)
   - pandas
   - matplotlib
   - scipy
