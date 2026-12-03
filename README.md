@@ -41,14 +41,14 @@
 
 Questions are numbered by owner (Q1–Q2, Q3–Q4, Q5–Q6), so the numbers stay the same if a question's content or type changes. Depth criteria (D1–D6) apply to non-ML questions only.
 
-| # | Question | Owner | Type | Depth criteria |
-|---|---|---|---|---|
-| Q1 | _TBD_ | Nguyễn Anh Khôi | Non-ML | _TBD_ |
-| Q2 | _TBD_ | Nguyễn Anh Khôi | ML | – |
-| Q3 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ |
-| Q4 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ |
-| Q5 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ |
-| Q6 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ |
+| # | Question | Owner | Type | Depth criteria | Notebook |
+|---|---|---|---|---|---|
+| Q1 | _TBD_ | Nguyễn Anh Khôi | Non-ML | _TBD_ | `02_analysis_q1.ipynb` |
+| Q2 | _TBD_ | Nguyễn Anh Khôi | ML | – | `03_ml_q2.ipynb` |
+| Q3 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ | `02_analysis_q3.ipynb` |
+| Q4 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ | `02_analysis_q4.ipynb` |
+| Q5 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ | `02_analysis_q5.ipynb` |
+| Q6 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ | `02_analysis_q6.ipynb` |
 
 ## Key findings
 
@@ -64,12 +64,29 @@ _TBD_
 ├── data/
 │   ├── raw/          # original data downloaded from Kaggle (not committed)
 │   └── processed/    # cleaned data produced by the notebooks (not committed)
-├── src/              # reusable Python modules
+├── src/
+│   └── data.py       # shared paths, load_clean(), report_rows()
 ├── notebooks/
-│   ├── 01_collection_exploration.ipynb
-│   ├── 02_analysis.ipynb
-│   └── 03_ml_question.ipynb
+│   ├── 01_collection_exploration.ipynb   # data collection, exploration, preprocessing, questions
+│   ├── 02_analysis_q1.ipynb              # one notebook per question (Q3–Q6: type to be decided)
+│   ├── 02_analysis_q3.ipynb
+│   ├── 02_analysis_q4.ipynb
+│   ├── 02_analysis_q5.ipynb
+│   ├── 02_analysis_q6.ipynb
+│   ├── 03_ml_q2.ipynb                    # ML question
+│   └── 04_summary.ipynb                  # key findings, limitations, future work, reflections
 └── slides.pdf
+```
+
+Each question has its own notebook so that members can work on separate branches without merge conflicts. A question notebook that switches between non-ML and ML is renamed with the matching prefix (`02_analysis_` or `03_ml_`).
+
+Code used by more than one notebook lives in `src/`. The question notebooks import it with:
+
+```python
+import sys
+from pathlib import Path
+sys.path.append(str(Path.cwd().parent))
+from src.data import load_clean, report_rows
 ```
 
 ## How to run
@@ -99,6 +116,6 @@ _TBD_
 
 3. **Run the notebooks in order**
 
-   1. `notebooks/01_collection_exploration.ipynb` – also saves the cleaned data to `data/processed/repositories_clean.pkl`, which the next two notebooks read
-   2. `notebooks/02_analysis.ipynb`
-   3. `notebooks/03_ml_question.ipynb`
+   1. `notebooks/01_collection_exploration.ipynb` – **run this first.** It saves the cleaned data to `data/processed/repositories_clean.pkl`, which every other notebook reads through `load_clean()`. The file is not committed, so each member runs notebook 01 once on their own machine.
+   2. The question notebooks `02_analysis_q*.ipynb` and `03_ml_q2.ipynb`, in any order.
+   3. `notebooks/04_summary.ipynb`
