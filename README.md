@@ -33,9 +33,18 @@
 
 ### Related public notebooks
 
-| Notebook | Author | How our questions differ |
-|---|---|---|
-| _TBD_ | _TBD_ | _TBD_ |
+Public notebooks and analyses that use the same dataset (checked on 2026-12-09). Four are Kaggle notebooks attached to the dataset; the other four are on GitHub or a blog.
+
+| Notebook | Author | What it covers | How our questions differ |
+|---|---|---|---|
+| [Github repos popularity AutoViz+CatBoost+SHAP](https://www.kaggle.com/code/dima806/github-repos-popularity-autoviz-catboost-shap) (Kaggle) | dima806 | Automated EDA (AutoViz, dataprep). CatBoost regression of `log10(Stars)` from created year, size, language, license, topics (bag of words), the `Has *` / `Is *` flags and default branch; RMSE against a mean baseline; SHAP explanations of each feature | _TBD_ |
+| [Top_20_highest_ Forks_github_data_analysis](https://www.kaggle.com/code/sanjoymondal0/top-20-highest-forks-github-data-analysis) (Kaggle) | Sanjoy Mondal | Bar chart of the 20 repositories with the most forks | _TBD_ |
+| [notebook80bd4e0f1d](https://www.kaggle.com/code/ankitavakil/notebook80bd4e0f1d) (Kaggle) | Ankita Vakil | Top 10 languages by number of repositories; average stars per language | _TBD_ |
+| [Github Repos Embedding](https://www.kaggle.com/code/eliasneuman/github-repos-embedding) (Kaggle) | Elias Neuman | Not an analysis: embeds `Name` + `Description` with OpenAI `text-embedding-ada-002` into LanceDB for semantic search | _TBD_ |
+| [lmkq/Programming-for-Data-Science](https://github.com/lmkq/Programming-for-Data-Science) (GitHub) | Nguyễn Duy Đăng Khoa, Lê Mỹ Khánh Quỳnh (HCMUS, Programming for Data Science, 2024) | Which topics are most common; how topics relate to popularity; whether repository age affects stars/forks; whether having a homepage makes a repository more popular | _TBD_ |
+| [CupakabraNo1/repo-analysis](https://github.com/CupakabraNo1/repo-analysis) (GitHub, R) | CupakabraNo1 | Pearson/Spearman correlations between stars and maintenance variables, size and language popularity; K-means clustering (k = 4) on popularity, size and inactivity | _TBD_ |
+| [bruno-santos382/dashboard-mineracao-dados](https://github.com/bruno-santos382/dashboard-mineracao-dados) (GitHub) | bruno-santos382 | Plotly dashboard: repositories created per year, whether older repositories have more stars, top 10 languages, license share, stars by language, star distribution, stars vs forks | _TBD_ |
+| [探索GitHub社区-热门项目及其特征分析](https://miyi23.top/shu-fen-github-cang-ku-tan-suo-fen-xi.html) (blog) | Bevis23 | Descriptive analysis: distributions of stars, forks and watchers; languages; license types; issues; use of project-management features; repository categories | _TBD_ |
 
 ## Questions
 
