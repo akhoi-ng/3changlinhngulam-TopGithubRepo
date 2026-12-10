@@ -56,12 +56,13 @@ Questions are numbered by owner (Q1–Q2, Q3–Q4, Q5–Q6), so the numbers stay
 | Q2 | _TBD_ | Nguyễn Anh Khôi | ML | – | `03_ml_q2.ipynb` |
 | Q3 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ | `02_analysis_q3.ipynb` |
 | Q4 | _TBD_ | Nguyễn Tấn Hiệu | _TBD_ | _TBD_ | `02_analysis_q4.ipynb` |
-| Q5 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ | `02_analysis_q5.ipynb` |
-| Q6 | _TBD_ | Ngô Trần Anh Khoa | _TBD_ | _TBD_ | `02_analysis_q6.ipynb` |
+| Q5 | Among the five most common named languages, does the gap in median forks per 100 stars persist within comparable star ranges? | Ngô Trần Anh Khoa | Non-ML | D3, D4 | `02_analysis_q5.ipynb` |
+| Q6 | How does the archived share differ by license-record status within creation cohorts, and does the pattern persist with three-year cohorts? | Ngô Trần Anh Khoa | Non-ML | D2, D3, D4, D6 | `02_analysis_q6.ipynb` |
 
 ## Key findings
 
-_TBD_
+- **Q5.** Among the five most common named languages, Java had the highest median forks per 100 stars (25.85) and TypeScript the lowest (12.22). Java led TypeScript in all four star ranges.
+- **Q6.** The archived share was 6.95% among repositories with a license record and 5.46% among those with missing license information. The recorded group had a higher share in 10 of 16 annual cohorts and 4 of 6 three-year cohorts.
 
 ## Repository structure
 
