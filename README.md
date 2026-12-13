@@ -61,6 +61,7 @@ Questions are numbered by owner (Q1–Q2, Q3–Q4, Q5–Q6), so the numbers stay
 
 ## Key findings
 
+- **Q2.** Publishing information predicts a top-10% repository only weakly. On repositories created in 2020-2022, the gradient boosting model reached a PR-AUC of 0.165 (95% bootstrap interval 0.158-0.173) against 0.100 for random ranking, and 21% of the 10% highest-scored repositories really were top 10%. `Has Homepage` mattered most: 14.6% of repositories with a homepage were top 10%, against 7.6% without. The patterns learned from 2008-2019 still held for newer repositories, but less well (PR-AUC 0.165 on the test set against 0.189 in cross-validation).
 - **Q5.** Among the five most common named languages, Java had the highest median forks per 100 stars (25.85) and TypeScript the lowest (12.22). Java led TypeScript in all four star ranges.
 - **Q6.** The archived share was 6.95% among repositories with a license record and 5.46% among those with missing license information. The recorded group had a higher share in 10 of 16 annual cohorts and 4 of 6 three-year cohorts.
 
@@ -78,7 +79,7 @@ Questions are numbered by owner (Q1–Q2, Q3–Q4, Q5–Q6), so the numbers stay
 │   └── data.py       # shared paths, load_clean(), report_rows()
 ├── notebooks/
 │   ├── 01_collection_exploration.ipynb   # data collection, exploration, preprocessing, questions
-│   ├── 02_analysis_q1.ipynb              # one notebook per question (Q3–Q6: type to be decided)
+│   ├── 02_analysis_q1.ipynb              # one notebook per question (Q3-Q4: type to be decided)
 │   ├── 02_analysis_q3.ipynb
 │   ├── 02_analysis_q4.ipynb
 │   ├── 02_analysis_q5.ipynb
