@@ -18,7 +18,8 @@
 | Data exploration and preprocessing (`01_collection_exploration.ipynb`, sections 1–2) | Nguyễn Anh Khôi |
 | Question formulation (`01_collection_exploration.ipynb`, section 3) | each owner writes their own two questions |
 | Analysis Q1–Q6 | see question list below |
-| README, slides | _TBD_ |
+| README | Nguyễn Anh Khôi (each owner wrote the parts about their own questions) |
+| Slides | Ngô Trần Anh Khoa |
 
 ## Dataset
 
