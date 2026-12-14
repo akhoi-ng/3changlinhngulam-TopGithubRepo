@@ -1,0 +1,17 @@
+Language,First Appeared,Typing,Source
+C,1972,static,https://en.wikipedia.org/wiki/C_(programming_language)
+Objective-C,1984,static,https://en.wikipedia.org/wiki/Objective-C
+C++,1985,static,https://en.wikipedia.org/wiki/C%2B%2B
+Shell,1989,dynamic,https://en.wikipedia.org/wiki/Bash_(Unix_shell)
+Python,1991,dynamic,https://en.wikipedia.org/wiki/Python_(programming_language)
+Java,1995,static,https://en.wikipedia.org/wiki/Java_(programming_language)
+JavaScript,1995,dynamic,https://en.wikipedia.org/wiki/JavaScript
+PHP,1995,dynamic,https://en.wikipedia.org/wiki/PHP
+Ruby,1995,dynamic,https://en.wikipedia.org/wiki/Ruby_(programming_language)
+C#,2000,static,https://en.wikipedia.org/wiki/C_Sharp_(programming_language)
+Go,2009,static,https://en.wikipedia.org/wiki/Go_(programming_language)
+Kotlin,2011,static,https://en.wikipedia.org/wiki/Kotlin_(programming_language)
+Dart,2011,static,https://en.wikipedia.org/wiki/Dart_(programming_language)
+TypeScript,2012,static,https://en.wikipedia.org/wiki/TypeScript
+Swift,2014,static,https://en.wikipedia.org/wiki/Swift_(programming_language)
+Rust,2015,static,https://en.wikipedia.org/wiki/Rust_(programming_language)
